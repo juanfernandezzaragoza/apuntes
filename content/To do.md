@@ -2,6 +2,7 @@
 title: to do
 draft: true
 ---
+- Revisar si no está aún, pero habría que hacer algo sobre que la regulación no sirve.
 ---
 1. small pond ism
 2. Minkado y mediana (posiblemente post viaje)?
@@ -155,7 +156,6 @@ Preguntas científicas no respondidas
 -------
 Otros enfoques
 	Marxismo
-		clase social
 		estructura-superestructura
 		sistema económico
 		valor

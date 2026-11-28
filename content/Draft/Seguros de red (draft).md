@@ -1,5 +1,12 @@
+---
+title: Seguros de red
+draft: false
+---
+Dada la [[externalidad]] de [[explotación o seguridad|asegurar un ecosistema contra su fragilidad sistémica]], sostener redes de rentabilidad subóptima que no estén sujetas a las mismas vulnerabilidades de las redes hegemónicas favorece la robustez humana.
 
 
+
+En general, sostener redes alternativas es bueno para todos (porque mejora )
 
 (network insurance)
 1. Por qué es distinto a un seguro normal
