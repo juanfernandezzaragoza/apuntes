@@ -2,7 +2,13 @@
 title: to do
 draft: true
 ---
-
+1. Intentar eliminar relaciones de status y poder no tiene sentido
+	1. Cooperación -> intermotivación -> dinámicas de poder (y diferencias en cuánto aporta cada uno)
+	2. Lo que queremos evitar es jerarquías (poder que se retroalimenta)
+	3. Si el status puede moderar jerarquías, todo bien, la cosa se rompe cuando no
+2. Desgarro
+	1. Cuando una persona puede lograr que el individuo mediano banque su poder
+	2. Un pequeño grupo empieza a conquistar poder para sí mismo (sin que esto llegue a ser penalizado por el grupo grande)
 ---
 1. small pond ism
 2. Minkado y mediana (posiblemente post viaje)?
