@@ -1,3 +1,8 @@
+---
+draft: true
+---
+
+
 1. WorryDream, Bret Victor https://worrydream.com/ 
 2. Blog de Paul Graham
 3. Chris Olah 
