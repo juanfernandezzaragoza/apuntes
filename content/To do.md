@@ -9,6 +9,10 @@ draft: true
 2. Desgarro
 	1. Cuando una persona puede lograr que el individuo mediano banque su poder
 	2. Un pequeño grupo empieza a conquistar poder para sí mismo (sin que esto llegue a ser penalizado por el grupo grande)
+3. Vínculo entre ambos:
+	1. Delegabilidad del status / poder
+	2. Reglas que limitan la delegabilidad del status
+	3. Catástrofe (punto crítico) de delegabilidad que rompe todo
 ---
 1. small pond ism
 2. Minkado y mediana (posiblemente post viaje)?
