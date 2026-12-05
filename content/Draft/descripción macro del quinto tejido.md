@@ -2,7 +2,7 @@
 draft: true
 ---
 
-Al menos de a qué aspirar
+Al menos, una descripción de a qué aspirar
 - Votación por mediana
 - validación
 - etc

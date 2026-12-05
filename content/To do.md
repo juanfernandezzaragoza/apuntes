@@ -9,15 +9,28 @@ draft: true
 2. Desgarro
 	1. Cuando una persona puede lograr que el individuo mediano banque su poder
 	2. Un pequeño grupo empieza a conquistar poder para sí mismo (sin que esto llegue a ser penalizado por el grupo grande)
+	3. Link a competencia por la motivación
+	4. Link desde reglas contra la concentración
 3. Vínculo entre ambos:
 	1. Delegabilidad del status / poder
 	2. Reglas que limitan la delegabilidad del status
 	3. Catástrofe (punto crítico) de delegabilidad que rompe todo
+	4. 
 ---
 1. small pond ism
 2. Minkado y mediana (posiblemente post viaje)?
 3. Menú de distorsiones de las emociones
 4. nivel de abstracción
+
+---
+
+
+- El status es parcialmente delegable, esto permitiría sostener jerarquías (ya el status tiene en sí las dinámicas capaces de forjar jerarquías)
+- La reciprocidad también podría hacerlo. El mercado también
+- El status, para sobrevivir a estas concentraciones de poder, tiene reglas. (reglas contra la concentración)
+
+Hay algo sobre reglas que prevengan la concentración de poder? Prevenir la concentración requiere reglas que puedan escalar.
+< esto tendría que conectarse con una entrada sobre la externalidad de dar poder al jerarca>
 
 
 ---
