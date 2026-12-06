@@ -6,12 +6,7 @@ draft: true
 	1. Cooperación -> intermotivación -> dinámicas de poder (y diferencias en cuánto aporta cada uno)
 	2. Lo que queremos evitar es jerarquías (poder que se retroalimenta)
 	3. Si el status puede moderar jerarquías, todo bien, la cosa se rompe cuando no
-2. Desgarro
-	1. Cuando una persona puede lograr que el individuo mediano banque su poder
-	2. Un pequeño grupo empieza a conquistar poder para sí mismo (sin que esto llegue a ser penalizado por el grupo grande)
-	3. Link a competencia por la motivación
-	4. Link desde reglas contra la concentración
-3. Vínculo entre ambos:
+2. Vínculo entre ambos:
 	1. Delegabilidad del status / poder
 	2. Reglas que limitan la delegabilidad del status
 	3. Catástrofe (punto crítico) de delegabilidad que rompe todo
@@ -23,11 +18,20 @@ draft: true
 4. nivel de abstracción
 
 ---
+Regla:
+- Asociación entre una acción y una penalización/premio.
+- En este contexto, hablamos de reglas hechas por humanos (premios y castigos impuestos por seres humanos, reglas enforceadas por seres humanos)
+- Puede ser explícita o implícita.
+- Tiene que apoyarse, en última instancia, en algún tejido capaz de sostenerla.
+----
+Aplicaciones -> cuidar los valores (teniendo en cuenta que sufren el desgarro).
 
 
+---
 - El status es parcialmente delegable, esto permitiría sostener jerarquías (ya el status tiene en sí las dinámicas capaces de forjar jerarquías)
 - La reciprocidad también podría hacerlo. El mercado también
 - El status, para sobrevivir a estas concentraciones de poder, tiene reglas. (reglas contra la concentración)
+- **No vamos a prevenir "el padrino" esencialmente, pero sí podemos tener normas que lo prevengan dentro del sistema **
 
 Hay algo sobre reglas que prevengan la concentración de poder? Prevenir la concentración requiere reglas que puedan escalar.
 < esto tendría que conectarse con una entrada sobre la externalidad de dar poder al jerarca>
