@@ -18,13 +18,9 @@ draft: true
 4. nivel de abstracción
 
 ---
-Regla:
-- Asociación entre una acción y una penalización/premio.
-- En este contexto, hablamos de reglas hechas por humanos (premios y castigos impuestos por seres humanos, reglas enforceadas por seres humanos)
-- Puede ser explícita o implícita.
-- Tiene que apoyarse, en última instancia, en algún tejido capaz de sostenerla.
+
 ----
-Aplicaciones -> cuidar los valores (teniendo en cuenta que sufren el desgarro).
+Aplicaciones -> cuidar los valores (teniendo en cuenta que sufren el desgarro). 
 
 
 ---
@@ -69,6 +65,11 @@ Quedó "oculto" por los modelos de los economistas, pero es lo mismo de siempre
 
 ---
 
+Normas sexuales como parte de la presión por crecer o perecer? Prevenir cualquier distracción? (descreo de que este tipo de normas volverían si lográramos extender el chisme.
+
+No creo que haya una continuidad entre el tabú del incesto o de la pedofilia y otras normas sexuales (como la monogamia de por vida etc) -> una previene escaladas armamentistas, otras simplemente se centran en "no distraernos" - o quizás evitar conflictos?
+
+---
 El mercado primero se sembró y después escaló
 
 Las revoluciones son procesos exponenciales
