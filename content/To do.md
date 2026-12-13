@@ -12,10 +12,9 @@ draft: true
 	3. Catástrofe (punto crítico) de delegabilidad que rompe todo
 	4. 
 ---
-1. small pond ism
-2. Minkado y mediana (posiblemente post viaje)?
-3. Menú de distorsiones de las emociones
-4. nivel de abstracción
+1. Minkado y mediana (posiblemente post viaje)?
+2. Menú de distorsiones de las emociones
+3. nivel de abstracción
 
 ---
 
