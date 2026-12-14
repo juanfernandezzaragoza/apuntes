@@ -2,6 +2,10 @@
 title: to do
 draft: true
 ---
+Crecimiento por comunidades anidadas (de ambientalismo)
+
+--
+
 1. Intentar eliminar relaciones de status y poder no tiene sentido
 	1. Cooperación -> intermotivación -> dinámicas de poder (y diferencias en cuánto aporta cada uno)
 	2. Lo que queremos evitar es jerarquías (poder que se retroalimenta)
@@ -17,6 +21,10 @@ draft: true
 3. nivel de abstracción
 
 ---
+CURIOSIDADES
+1. El tequio y pagar (audio que mandé a facu)
+2. La escritura?
+
 
 ----
 Aplicaciones -> cuidar los valores (teniendo en cuenta que sufren el desgarro). 
@@ -114,17 +122,11 @@ Crecimiento de la desigualdad por disputa de redes -> revisar qué se hizo y qu�
 ----
 índice de cómo los problemas emocionales vienen de distorsiones en la red (para tenerlos todos ahí e irlos completando)
 
-----
-sistema básico vs subsidiario (no sé dónde tengo hecha esta distinción pero es importante) -> profundizar por qué es importante => tejido de cooperación usa el término "básico" sin referir o linkear nada más
-1. Todo tiene un sistema fundamental
-2. Estabilidad interna - competencia entre sí -> la dinámica de competencia entre tejidos sigue patrones específicos
+--
+
 
 
 ---
-
-A partir de los efectos de red -> pérdida de valor social? por desplazar otros tejidos (idea de Thiel y los monopolios)
-	-> Decir que como los efectos de red muestran lo que pasa en cámara rápida, eso es el proceso acelerado de lo que pasa con la sociedad.
------
 
 Des-duplicar los efectos de red! 
 Y asegurarse en el futuro de que no duplico nada.
@@ -197,9 +199,7 @@ Otros enfoques
 1. La valoración comunitaria y la eficiencia en ella. -> Motivación (subsistemas)
 
 en torno al sistema de rangos
-- Conviene dejar todo por subir o por no bajar (es una entrada alternativa quizás, o no?)
 
-- Amistad como crédito de reciprocidad
 - Popularidad como crédito de admiración? o lealtad?
 ---
 
@@ -214,7 +214,6 @@ A modo de readme: https://notes.nicolevanderhoeven.com/How+to+publish+Obsidian+n
 - Las jerarquías resuelven externalidades (siempre que convenga al jerarca)
  - La versión explícita de un tejido no nos hace sentir bien emocionalmente.
 
-- Sistemas básicos (y subsidiarios)-> ejemplo
 - Qué es "compensar"
 - Ejemplos de reconocimiento
 - Clasificación de tejidos en escalas y niveles (y explicación de por qué no)...

@@ -8,4 +8,6 @@ Por ejemplo, algunas ciudades-estado de Italia contrataban un jefe de la policí
 
 En otro ejemplo, varias comunidades esperan que sus participantes más ricos donen parte de su riqueza (en dinámicas como el Potlach, en los Big Men en Melanesia, o en el sistema de cargos mesoamericano). Esto se corresponde, además, con dinámicas encarnadas en las [[emociones de cooperación|emociones]], donde la [[envidia y lástima|envidia]] busca prevenir el reconocimiento excesivo y exige generosidad de los participantes más exitosos para avalar su éxito.
 
-En la cotidianidad, varios sistemas de reconocimiento reprueban ser un "chupamedias", es decir, excederse en beneficios al jefe, docente o [[jerarquías|figura de autoridad]], lo cual penaliza la [[externalidad]] negativa de dar poder a un jerarca.
+En la cotidianidad, varios sistemas de reconocimiento reprueban ser un "chupamedias", es decir, excederse en beneficios al jefe, docente o [[jerarquías|figura de autoridad]], lo cual penaliza la [[externalidad]] negativa de dar poder a un jerarca. 
+
+Las reglas contra la concentración están estrechamente vinculadas con las [[reglas contra el crecimiento]].
