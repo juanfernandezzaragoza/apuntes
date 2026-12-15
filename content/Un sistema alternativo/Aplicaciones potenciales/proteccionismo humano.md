@@ -6,7 +6,7 @@ Una plataforma de inteligencia artificial lo suficientemente desarrollada podrí
 
 El riesgo anterior indica que necesitamos un proteccionismo humano, al menos hasta tener un [[quinto tejido|sistema económico distinto]] que no permita la [[extracción de excedentes]] por parte de jerarcas.
 
-El problema es que el proteccionismo es una restricción de la libertad o [[cápside]], que para ser efectiva, deberá penar su incumplimiento en formas cada vez más cruentas a medida que crezcan las asimetrías entre la economía que protege el trabajo humano y la economía integrada a las plataformas de IA. Este riesgo se mitigaría implementando la regla en forma [[escala de cooperación|escalable]].
+El problema es que el proteccionismo es una restricción de la libertad o [[cápside]], que para ser efectiva, deberá penar su incumplimiento en [[Distopía déspota-proteccionista|formas cada vez más cruentas]] a medida que crezcan las asimetrías entre la economía que protege el trabajo humano y la economía integrada a las plataformas de IA. Este riesgo se mitigaría implementando la regla en forma [[escala de cooperación|escalable]].
 
 Contra el proteccionismo humano, surge el [[contra el salario básico universal|salario básico universal]] a modo de [[ecolisis]]. 
 

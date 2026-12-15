@@ -1,6 +1,8 @@
 ---
 title: Crecer o perecer
 draft: false
+aliases:
+  - hipertrofia de jerarquías
 ---
 La [[competencia de tejidos]] causada por el [[desarrollo tecnológico]] lleva a que las [[organización|organizaciones]] estén obligadas a crecer para no desaparecer. Esto es porque las asimetrías productivas tienden a [[amplificación de asimetrías|amplificarse]].
 

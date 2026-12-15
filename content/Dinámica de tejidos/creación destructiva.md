@@ -1,6 +1,8 @@
 ---
 title: Paradoja del desarrollo
 draft: false
+aliases:
+  - paradoja del desarrollo
 ---
 La paradoja del desarrollo es que construir sistemas mejores puede terminar perjudicando a la mayoría, especialmente en contextos de [[efectos de red]] o [[rendimientos de escala]].
 

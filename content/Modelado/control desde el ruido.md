@@ -1,5 +1,5 @@
 ---
-title: control desde el ruido
+title: Control desde el ruido
 draft: false
 ---
 Dado que los modelos de la sociedad suelen ser imperfectos, dan lugar a [[perturbaciones|ruido]]. La peculiaridad que tiene el ruido de los modelos sociales es que depende de la actividad humana. Por lo tanto, para la sociedad, esas perturbaciones son una nueva variable de control, porque pueden encauzar al sistema. 
@@ -12,4 +12,4 @@ En la sociedad, el [[etostato]] y la [[competencia de tejidos]] describen los as
 
 Me gusta imaginar una disciplina centrada en el control desde el ruido, a la que denomino [[capurnética]]. 
 
-Un modo especialmente impactante que tienen las pequeñas perturbaciones para afectar a la dinámica macroscópica de un sistema es la exponencialidad. En otras palabras, retroalimentar el crecimiento de fenómenos microscópicos puede transformarlos rápidamente en fenómenos macroscópicos.
+Un modo especialmente impactante que tienen las pequeñas perturbaciones para afectar a la dinámica macroscópica de un sistema es la [[paradoja de las exponenciales|exponencialidad]]. En otras palabras, retroalimentar el crecimiento de fenómenos microscópicos puede transformarlos rápidamente en fenómenos macroscópicos.

@@ -1,5 +1,5 @@
 ---
-title: personas directas
+title: Personas directas
 draft: false
 ---
 La [[emociones de motivación|motivación]] de la mayoría de las personas tiene un fundamento social. Sin embargo, existe una minoría cuya motivación está desacoplada del impacto social de sus acciones. Más precisamente, pueden motivarse con actividades no alineadas con el [[reconocimiento]]. 

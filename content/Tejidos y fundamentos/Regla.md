@@ -1,5 +1,5 @@
 ---
-title: regla
+title: Regla
 draft: false
 ---
 Una regla es una relación entre acciones y o bien castigos o bien recompensas donde, para una misma regla, una misma acción recibe el mismo castigo o recompensa cada vez que sucede.

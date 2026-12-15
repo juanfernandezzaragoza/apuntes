@@ -10,5 +10,5 @@ El ejemplo anterior ilustra que a veces la humanidad no aplica sus conocimientos
 
 Creo que gran parte de los conocimientos científicos sobre la cooperación suelen quedar desconectados de algunos problemas apremiantes para la sociedad actual, incluso para personas que tienen en cuenta la teoría de la cooperación en otros contextos.
 
-**Vínculos externos**
+## Vínculos externos
 1. [Trees are mostly made of air](https://www.lesswrong.com/posts/xiTBpBDwubnr4MLRe/trees-are-mostly-made-of-air-and-a-generalizable-lesson-for) 

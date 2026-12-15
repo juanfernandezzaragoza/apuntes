@@ -4,7 +4,7 @@ draft: false
 ---
 El mito discursivista es la creencia errónea de que los argumentos alteran las actitudes o emociones de una población. Es creer que el discurso transforma la realidad cuando verdaderamente la realidad transforma el discurso.
 
-El mito nace porque las actitudes suelen [[racionalización|racionalizarse]] mediante argumentos, y porque los procesos [[intuición y razón|intuitivos]] que determinan nuestra conducta son inconscientes. Subjetivamente, sentimos que el discurso tiene efectos causales, mientras que pasamos por alto los factores causales subaycentes.
+El mito nace porque las actitudes suelen [[racionalización|racionalizarse]] mediante argumentos, y porque los procesos [[intuición y razón|intuitivos]] que determinan nuestra conducta son inconscientes. Subjetivamente, sentimos que el discurso tiene efectos causales, mientras que pasamos por alto los factores causales subyacentes.
 
 En realidad, nuestras actitudes no se adaptan a nuestras creencias o educación sino que, por el contrario, nuestras creencias se adaptan a nuestras actitudes. Las actitudes, en cambio, suelen obedecer a la [[sistema de intermotivación|motivación social]].
 
@@ -19,3 +19,7 @@ Para ilustrarlo con una metáfora, el discurso no _rema_ con su propia fuerza si
 Ejemplos de discurso que sí modifica actitudes:
 1. Las órdenes de un jerarca son discurso que modifica actitudes. El chisme también. En ambos casos, el discurso funciona porque encarna un [[tejido de cooperación]]. En general, las creencias que generan [[equilibrio estable|equilibrios]] pueden afectar la conducta poblacional.
 2. Las instrucciones para construir un puente o una nave espacial son discurso que modifica actitudes. En ambos casos, el discurso ayuda a resolver un problema que los individuos ya están motivados en resolver, gracias a algún tejido de cooperación que lo motiva.
+
+## Véase también
+- [[paradoja de la atención|Paradoja de la atención]]
+- [[falsas fuentes|Falsas fuentes]]

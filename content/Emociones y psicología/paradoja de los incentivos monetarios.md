@@ -11,5 +11,5 @@ El efecto se asoció a la [[disonancia cognitiva]]: cuando hacemos algo sin un i
 Así como ofrecer un pequeño pago reduce la motivación por hacer una acción, cobrar una pequeña multa puede aumentar la cantidad de infracciones.
 
 Esta paradoja puede generar un [[problemas de monetización|problema]] si se intenta construir un [[quinto tejido|sistema alternativo]] que use transacciones monetarias.
-### Véase también
+## Vínculos externos
 1. The Moral Economy: Why Good Incentives Are No Substitute for Good Citizens (Libro de Samuel Bowles)

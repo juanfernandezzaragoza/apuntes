@@ -14,4 +14,4 @@ La capacidad de motivar a otros depende de los [[tejido de cooperación|tejidos 
 
 Cuando las personas pertenecen a un sistema de conocimientos, tecnología y herramientas muy integrado, las relaciones de poder dependen principalmente de diferencias en la capacidad de motivar a otros (porque, dado el caso, uno podría acceder a las herramientas, conocimientos o destrezas que no posee directamente siempre que fuera capaz de motivar a personas que puedan acceder a ellos).
 
-En cambio, cuando las personas pertenecen a organizaciones diversas o poco integradas, y los participantes de cada una son relativamente incapaces de motivar a los participantes de otra a través de un mismo tejido, el acceso de cada parte a tecnología, herramientas y especialmente armamento cobran centralidad.
+En cambio, cuando las personas pertenecen a organizaciones diversas o poco integradas, y los participantes de cada una son relativamente incapaces de motivar a los participantes de otra a través de un mismo tejido, el acceso de cada parte a tecnología, herramientas y especialmente armamento cobra centralidad.

@@ -1,4 +1,5 @@
 ---
+title: Microlicitaciones
 draft: false
 ---
 Un posible modo de aspirar al [[bootstrapping]] de un [[quinto tejido|sistema alternativo]] es mediante una plataforma estatal que ofrezca pagar a cambio de hacer tareas de interés público. Sería una especie de "Keynesianismo de plataformas", donde el Estado posee una aplicación similar a Uber o Rappi, donde las tareas asignadas son, por ejemplo, limpiar las calles o arreglar baches.

@@ -10,7 +10,10 @@ En otro ejemplo, la variable "ser muy inteligente" y "ser muy esforzado" ambas l
 
 Es importante tener en cuenta a los colliders para evitar confundirlos con relaciones causales reales.
 
-### Vínculos externos
+## Véase también
+- [[fork|Fork]]
+
+## Vínculos externos
 
 1. [The Book of Why, Judea Pearl (Libro)](https://en.wikipedia.org/wiki/The_Book_of_Why)
 2. [Causality, Judea Pearl (Libro)](https://archive.illc.uva.nl/cil/uploaded_files/inlineitem/Pearl_2009_Causality.pdf)

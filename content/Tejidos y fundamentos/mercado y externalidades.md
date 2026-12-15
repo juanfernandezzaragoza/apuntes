@@ -12,6 +12,6 @@ En cambio, como cuidar las flores de la plaza pública a la que asisten cien per
 
 Por otra parte, el mercado puede promover externalidades negativas. Por ejemplo, sobrepescar un lago afecta negativamente a la comunidad porque debilita la pesca futura. Sin embargo, en contextos de mercado, cuantos más peces pesca cada uno, más peces puede vender y más recompensa recibe.
 
-**Vínculos externos**
+## Vínculos externos
 - [Excluibilidad](https://en.wikipedia.org/wiki/Excludability)
 - [Tragedia de los comunes](https://en.wikipedia.org/wiki/Tragedy_of_the_commons)

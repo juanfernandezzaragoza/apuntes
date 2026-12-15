@@ -1,6 +1,6 @@
 ---
 draft: false
-title: Alianzas en sistema de rangos
+title: Alianzas en sistemas de rangos
 ---
 Dado un [[sistema de rangos]], los integrantes de rangos superiores pueden formar alianzas por lazos [[reciprocidad|recíprocos]] o alianzas grupales por [[reconocimiento]] para cuidarse mutuamente las posiciones superiores de la escala de rangos. Cuando esto sucede, los individuos de alto rango enfrentan juntos a los individuos de menor rango que desafíen la posición de cualquiera de ellos.
 

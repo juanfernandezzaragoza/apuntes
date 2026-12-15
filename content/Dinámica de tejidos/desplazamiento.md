@@ -1,6 +1,8 @@
 ---
 title: Desplazamiento de organizaciones
 draft: false
+aliases:
+  - desplazamiento de organizaciones
 ---
 El desplazamiento de organizaciones es la desarticulación de un [[tejido de cooperación|tejido]] de [[nivel de cooperación|nivel grupal]] por el crecimiento de otro tejido que incorporó a sus participantes.
 

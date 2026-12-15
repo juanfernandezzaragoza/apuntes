@@ -12,7 +12,7 @@ El reconocimiento promueve las acciones de cooperación grupal que benefician a 
 
 Las [[organización|organizaciones]] regidas por el reconocimiento se llaman "comunidades".
 
-**Vínculos externos**
+## Vínculos externos
 - [Normas sociales](https://es.wikipedia.org/wiki/Norma_social)
 - [La complejidad de la cooperación](https://en.wikipedia.org/wiki/The_Complexity_of_Cooperation)
 - [Elinor Ostrom](https://es.wikipedia.org/wiki/Elinor_Ostrom)

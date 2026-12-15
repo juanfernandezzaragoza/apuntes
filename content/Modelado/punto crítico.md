@@ -8,4 +8,4 @@ Por ejemplo, una botella puede inclinarse una cierta cantidad de grados antes de
 
 En términos fluviales, los puntos críticos marcan la frontera entre una cuenca y otra. Cualquier mínimo movimiento que cruce la frontera lleva a que una gota de agua viaje en una u otra dirección.
 
-En la sociedad, los puntos críticos marcan la frontera entre que el sistema se dirija hacia un [[equilibrio estable]] u otro. Que un sistema con [[Dinámica de tejidos/efectos de red|efectos de red]] encuentre una [[bootstrapping|masa crítica]] podría considerarse un punto crítico que define si tenderá a disminuir o [[revolución|escalar exponencialmente]].
+En la sociedad, los puntos críticos marcan la frontera entre que el sistema se dirija hacia un [[equilibrio estable]] u otro. Que un sistema con [[efectos de red|efectos de red]] encuentre una [[bootstrapping|masa crítica]] podría considerarse un punto crítico que define si tenderá a disminuir o [[revolución|escalar exponencialmente]].

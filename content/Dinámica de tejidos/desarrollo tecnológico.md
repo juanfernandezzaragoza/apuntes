@@ -17,6 +17,5 @@ Lo anterior es una tendencia general a nivel histórico y podría tener excepcio
 
 La tendencia a que los tejidos de cooperación puedan escalar lleva a que [[competencia de tejidos|compitan entre sí]] por participantes. Además, la tendencia de los tejidos a escalar agrava el [[dilema central]].
 
-
-
-
+## Véase también
+- [[aceleración económica|Aceleración económica]]

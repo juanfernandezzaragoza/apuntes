@@ -12,6 +12,6 @@ Evitar este problema requeriría penalizar a quienes no penalicen al pescador. S
 
 Más aún, la reciprocidad puede promover externalidades negativas. Yo podría pedir, como favor, que un amigo sobrepesque el lago para darme peces, y devolverle trigo de mi cosecha. Si el costo para nosotros de debilitar la pesca en el futuro es menor que el beneficio de obtener los peces o el trigo, tendremos el incentivo de sobrepescar, gracias a la transacción que la reciprocidad habilita.
 
-**Vínculos externos**
+## Vínculos externos
 - [Problema del polizón o free-rider](https://en.wikipedia.org/wiki/Free-rider_problem)
 - [Tragedia de los comunes](https://en.wikipedia.org/wiki/Tragedy_of_the_commons)

@@ -20,4 +20,4 @@ Las siguientes [[emociones de cooperación|emociones]] implementan y navegan tej
 |                                                             | Depresión    | Posición desfavorable estable   | No estresar a los de arriba (señalizar no subir) | :(      |
 |                                                             | Ansiedad     | Posición desfavorable inestable | Protegerse del estrés                            | :(      |
 |                                                             | Entusiasmo   | Desplazamiento hacia arriba     | Subir más                                        | :)      |
-|                                                             | Felicidad    | Posición favorable              | Paz y prosperidad                                | :)      |
+|                                                             | Felicidad    | Posición favorable estable      | Paz y prosperidad                                | :)      |

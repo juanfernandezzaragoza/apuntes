@@ -8,6 +8,6 @@ La centralización del aprecio es frecuente en las redes sociales digitales, y s
 
 A medida que la atención se centralizó, las redes sociales se transformaron en plataformas de entretenimiento.
 
-
-
-
+## Véase también
+- [[Cabeza de ratón]]
+- [[costo a la aglomeración]]

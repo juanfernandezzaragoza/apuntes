@@ -10,7 +10,7 @@ Algunos problemas coyunturales pueden resolverse cambiando una élite por otra. 
 
 Creo, sin embargo, que los problemas estructurales no dependen de la élite de turno. Algunos ejemplos son:
 1. Que hayan emergido élites, sistemáticamente, en todas las sociedades.
-2. Las élites obtuvieran un [[jerarquías y poder|poder]] sobre el resto de la población, que se retroalimenta y aumenta la desigualdad.
+2. Que las élites obtengan un [[jerarquías y poder|poder]] sobre el resto de la población, que se retroalimenta y aumenta la desigualdad.
 3. Que el poder tienda a concentrarse hasta el punto del [[despotismo]] o el [[colapso]].
 
 Los problemas estructurales no se resuelven caracterizando, interviniendo o desplazando a tal o cual élite, sino interviniendo los mecanismos subyacentes que hacen emerger a las élites y su funcionamiento.

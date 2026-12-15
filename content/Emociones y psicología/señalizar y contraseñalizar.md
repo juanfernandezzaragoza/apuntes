@@ -1,5 +1,5 @@
 ---
-title:
+title: Señalizar y contraseñalizar
 draft: false
 ---
 Señalizar es llevar a cabo una actividad para proveer información sobre alguna propiedad de sí mismos que no puede observarse directamente.

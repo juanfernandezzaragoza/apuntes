@@ -9,3 +9,6 @@ Como sentir que la propia posición está siendo amenazada impulsa a violentar a
 Cuando aparecen ventanas de volatilidad de rangos, los de arriba suelen estresarse y agredir a los de abajo para cuidar su posición. Entonces el letargo deja de ser adaptativo para los de abajo, y les conviene mantenerse alertas y activar el sistema simpático y las respuestas de "lucha o huida". Estas respuestas caracterizan la ansiedad.
 
 La depresión y la ansiedad son dos caras de una misma moneda. Ambas perciben una posición de rango vulnerable, y responden distinto según si el sistema es estable o volátil.
+
+## Véase también
+- [[crisis de ansiedad y depresión|Crisis de ansiedad y depresión]]

@@ -14,4 +14,5 @@ Las oleadas sucesivas de liberaciones pueden generar la apariencia de que la his
 
 Para las cápsides utilizadas como [[cápside#Ejemplos históricos|ejemplos]] en la entrada correspondiente, la burguesía de las ciudades abolió la servidumbre feudal en las llamadas “revoluciones burguesas”, Gran Bretaña impulsó las independencias latinoamericanas que pusieron fin al proteccionismo español, y la Unión de Estados del Norte venció a la Confederación del Sur en la guerra civil de los Estados Unidos para terminar con la esclavitud.
 
-
+## Véase también
+- [[Fin de la propiedad privada]]

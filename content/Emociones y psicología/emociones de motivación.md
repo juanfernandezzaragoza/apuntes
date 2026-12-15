@@ -10,7 +10,7 @@ En contextos de [[reconocimiento]], nuestras [[emociones de cooperación|emocion
 
 La motivación sufre [[crisis de motivación|crisis]] debido a las [[distorsiones]] del tejido social.
 
-**Vínculos externos**
+## Vínculos externos
 
 1. [Estado de _flow_](https://en.wikipedia.org/wiki/Flow_(psychology))
 2. [Mihaly Csikszentmihalyi](https://en.wikipedia.org/wiki/Mihaly_Csikszentmihalyi)

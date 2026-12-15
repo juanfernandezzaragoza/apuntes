@@ -11,6 +11,6 @@ La reciprocidad indirecta no escala porque requiere que todos los participantes 
 
 Como valorar el dinero es un [[equilibrio estable]], el mercado permite devolver algo valioso (dinero) inmediatamente al recibir un favor. La inmediatez vuelve innecesario implementar sistemas que controlen y motiven la devolución futura.
 
-Recordemos que la reciprocidad no escalaba porque garantizar la devolución futura de los favores requería una alta probabilidad de reencuentros. La alta probabilidad de reencuentros no aplica a contextos como el comercio de larga distancia o a la mayoría de las relaciones al interior de una ciudad.
+Recordemos que [[reciprocidad no escala|la reciprocidad no escalaba]] porque garantizar la devolución futura de los favores requería una alta probabilidad de reencuentros. La alta probabilidad de reencuentros no aplica a contextos como el comercio de larga distancia o a la mayoría de las relaciones al interior de una ciudad.
 
 La inmediatez eliminó el requisito de los reencuentros probables, lo cual permitió aplicar una versión explícita de la reciprocidad a grandes ciudades y grandes distancias.

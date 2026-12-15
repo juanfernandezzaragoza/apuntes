@@ -1,6 +1,8 @@
 ---
-title: Explotación o seguridad
+title: Eficiencia o robustez
 draft: false
+aliases:
+  - explotación o seguridad
 ---
 Una [[externalidad]] interesante es que, si todos los participantes de un ecosistema adoptan el mismo modo de hacer las cosas, aumenta la fragilidad del ecosistema. 
 

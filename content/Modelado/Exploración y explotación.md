@@ -8,3 +8,5 @@ En general, suele haber un *tradeoff* entre la exploración y explotación. Dedi
 
 Sistémicamente, es la diferencia entre aprovechar un [[óptimo local y óptimo global|óptimo local]] (explotación) o atreverse a surcar valles buscando un óptimo global.
 
+## Véase también
+- [[Externalidad de explorar]]

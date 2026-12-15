@@ -10,6 +10,6 @@ En cambio, los sistemas de cooperación individual no son capaces de forzar a to
 
 Los sistemas de cooperación individual permiten las [[externalidad|externalidades]], mientras que los sistemas de cooperación grupal son capaces de prevenirlas. Esto es porque, en los sistemas de cooperación individual, tanto penalizar una externalidad negativa como recompensar una externalidad positiva son, a su vez, externalidades positivas. En la práctica, los sistemas de cooperación individual suelen ser moderados por sistemas de cooperación grupal.
 
-**Véase también**
+## Véase también
 - [[reciprocidad y externalidades]]
 - [[mercado y externalidades]]

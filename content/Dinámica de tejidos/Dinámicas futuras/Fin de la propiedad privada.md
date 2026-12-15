@@ -1,5 +1,5 @@
 ---
-title: Fin de la propiedad material
+title: Fin de la propiedad privada
 draft: false
 ---
 En algún momento, la [[competencia de tejidos]] y su consecuente concentración de [[poder]] podrían terminar con la propiedad privada de las máquinas, los insumos de la producción o las tierras.

@@ -11,3 +11,6 @@ En una comunidad pequeña, si perdemos nuestro lugar, es porque alguien que esta
 El estrés activa el sistema simpático (aumenta los ritmos cardíaco y respiratorio, reduce el sueño y la digestión, y prepara el cuerpo para la acción). El estrés lleva a agredir a los de abajo, no a los de arriba, y hacerlo reduce sistemáticamente los síntomas del estrés, no sólo en humanos sino también en otros primates. 
 
 El estrés nos concentra en pelear, y reduce habilidades cognitivas como el pensamiento lógico o abstracto.
+
+## Véase también
+- [[crisis de estrés|Crisis de estrés]]

@@ -1,6 +1,8 @@
 ---
 title: Convergencia de valores
 draft: false
+aliases:
+  - convergencia de valores
 ---
 En el [[reconocimiento]], todos los participantes de una misma comunidad tienden a recompensar y penalizar en igual magnitud.
 

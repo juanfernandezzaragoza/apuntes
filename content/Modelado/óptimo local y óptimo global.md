@@ -1,5 +1,5 @@
 ---
-title: óptimo local
+title: Óptimo local
 draft: false
 ---
 Un punto óptimo para una variable es un punto donde esa variable es máxima. Por ejemplo, si nos gusta la altura, el punto óptimo de altura es la cumbre de una montaña, porque es donde la altura es máxima. Si la altura nos molesta, el punto óptimo es el fondo de un pozo, porque es donde la altura es mínima.
