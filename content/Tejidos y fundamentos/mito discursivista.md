@@ -17,7 +17,7 @@ Para ilustrarlo con una metáfora, el discurso no _rema_ con su propia fuerza si
 2. Desamparo por cambio de creencias: Desde la revolución industrial, las personas se alejaron de creencias religiosas, y al mismo tiempo aumentó la sensación de desamparo. La tradición filosófica atribuyó el desamparo al cambio en las creencias. En realidad, tanto el desamparo como el abandono de ideas religiosas sostenidas por comunidades respondía al [[desplazamiento de comunidades]] producto del desarrollo tecnológico.
 
 Ejemplos de discurso que sí modifica actitudes:
-1. Las órdenes de un jerarca son discurso que modifica actitudes. El chisme también. En ambos casos, el discurso funciona porque encarna un [[tejido de cooperación]]. En general, las creencias que generan [[equilibrio estable|equilibrios]] pueden afectar la conducta poblacional.
+1. Las órdenes de un jerarca son discurso que modifica actitudes. El [[chisme]] también. En ambos casos, el discurso funciona porque encarna un [[tejido de cooperación]]. En general, las creencias que generan [[equilibrio estable|equilibrios]] pueden afectar la conducta poblacional.
 2. Las instrucciones para construir un puente o una nave espacial son discurso que modifica actitudes. En ambos casos, el discurso ayuda a resolver un problema que los individuos ya están motivados en resolver, gracias a algún tejido de cooperación que lo motiva.
 
 ## Véase también
